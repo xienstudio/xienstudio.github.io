@@ -120,6 +120,18 @@ figcaption { margin-top: 8px; font-size: 1rem; font-weight: 600; }
 .policy p { margin-top: 12px; }
 
 footer { background: var(--ink); color: var(--white); padding-block: 26px; font-size: 1rem; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 26px; }
+footer a, footer button { padding: 0; border: 0; background: none; font: inherit; color: inherit; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+button:focus-visible { outline: 3px solid var(--blush); outline-offset: 4px; }
+
+/* Paghingi ng pahintulot sa cookies (consent.js) */
+.consent { position: sticky; bottom: 0; z-index: 4; padding-block: 18px; background: var(--skin); border-top: 4px solid var(--ink); }
+.consent .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 32px; }
+.consent p { flex: 1 1 320px; font-size: 1rem; line-height: 1.45; }
+.consent a { color: inherit; font-weight: 600; }
+.consent div div { display: flex; gap: 12px; }
+.consent button { padding: 10px 20px; border: 0; background: var(--ink); color: var(--white); font: 400 1.05rem/1.2 Anton, Impact, sans-serif; cursor: pointer; }
+.consent button:hover { background: var(--blush); color: var(--ink); }
 
 @media (max-width: 720px) {
   html { scroll-padding-top: 112px; }
