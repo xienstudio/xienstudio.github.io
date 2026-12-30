@@ -1,15 +1,14 @@
-// Meta Pixel. It loads only after the visitor presses "Allow". Without a pixel ID, nothing is shown or loaded.
-const PIXEL_ID = '';
+// Meta Pixel. It loads only after the visitor presses "Allow".
+const PIXEL_ID = '4514280972171587';
 
 (() => {
-  if (!PIXEL_ID && !new URLSearchParams(location.search).has('consent-preview')) return;
   const KEY = 'ad-measurement', root = new URL('.', document.currentScript.src);
   const read = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
   const save = v => { try { localStorage.setItem(KEY, v); } catch { /* storage is blocked: ask again next time */ } };
 
   let loaded = false;
   const load = () => {
-    if (loaded || !PIXEL_ID) return;
+    if (loaded) return;
     loaded = true;
     const f = window.fbq = window._fbq = function () { f.callMethod ? f.callMethod.apply(f, arguments) : f.queue.push(arguments); };
     f.push = f; f.loaded = true; f.version = '2.0'; f.queue = [];
