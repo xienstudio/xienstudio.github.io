@@ -3,6 +3,9 @@
 const GAMES = [
   { name: 'Kurakot Run', folder: 'kurakotrun' },
   { name: 'Kurakot Wars', folder: 'kurakotwars' },
+  { name: 'Biyahe', folder: 'biyahe' },
+  { name: 'Harurot', folder: 'harurot' },
+  { name: 'Life of Zero', folder: 'lifeofzero' },
 ];
 
 // Opens under "Games" on mouse hover, keyboard focus, or tap. Without JavaScript, "Games" is still a normal link.
