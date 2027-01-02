@@ -94,7 +94,7 @@ nav a:hover { border-color: var(--blush); }
 .run { --game: #ffc233; }
 .wars { --game: #6d35c4; --on-game: var(--white); }
 .biyahe { --game: #1f4a94; --on-game: var(--white); }
-.harurot { --game: #ff8f2b; }
+.harurot { --game: #62b6ff; }
 .zero { --game: #33264f; --on-game: var(--white); }
 .game-hero { background: var(--game); color: var(--on-game); padding-block: clamp(40px, 6vw, 80px); }
 .game-hero .wrap { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(28px, 5vw, 64px); align-items: center; }
